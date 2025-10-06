@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Praktikum 3: List, Table, dan Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="praktikum-container">
+        <div class="praktikum-header">
+            <h1>Praktikum 3 - List, Table, dan Form</h1>
+            <a href="login.html" class="logout-btn">Logout</a>
+        </div>
+
+        <form action="proses.php" method="POST">
+            <fieldset>
+                <legend>Data Mahasiswa</legend>
+
+                <label for="nama">Nama:</label>
+                <input type="text" id="nama" name="nama" required>
+
+                <label for="nim">NIM:</label>
+                <input type="text" id="nim" name="nim" required>
+
+                <label for="kelas">Kelas:</label>
+                <input type="text" id="kelas" name="kelas" required>
+
+                <label>Jenis Kelamin:</label>
+                <div class="gender-options">
+                    <label><input type="radio" name="gender" value="Laki-laki"> Laki-laki</label>
+                    <label><input type="radio" name="gender" value="Perempuan"> Perempuan</label>
+                </div>
+
+                <label for="jurusan">Program Studi:</label>
+                <select id="jurusan" name="jurusan" required>
+          <option value="">-- Pilih Jurusan --</option>
+          <option value="Teknik Informatika">Teknik Informatika</option>
+          <option value="Sistem Informasi">Sistem Informasi</option>
+          <option value="Desain Komunikasi Visual">Desain Komunikasi Visual</option>
+          <option value="Rekayasa Perangkat Lunak">Rekayasa Perangkat Lunak</option>
+        </select>
+
+                <label for="materi">Materi Praktikum (pilih lebih dari satu):</label>
+                <select id="materi" name="materi[]" multiple size="5">
+          <option value="HTML & CSS">HTML & CSS</option>
+          <option value="Dasar PHP">Dasar PHP</option>
+          <option value="Pemrograman Python">Pemrograman Python</option>
+          <option value="Database MySQL">Database MySQL</option>
+          <option value="Pemrograman OOP">Pemrograman OOP</option>
+        </select>
+
+                <label for="catatan">Catatan Tambahan:</label>
+                <textarea id="catatan" name="catatan" rows="3" placeholder="Tulis sesuatu..."></textarea>
+
+                <button type="submit">Tambahkan Data</button>
+            </fieldset>
+        </form>
+
+        <h2>Daftar Praktikum Sebelumnya</h2>
+        <ul>
+            <li>Praktikum 1 - HTML Dasar</li>
+            <li>Praktikum 2 - CSS Layout</li>
+            <li>Praktikum 3 - Form dan Input</li>
+        </ul>
+
+        <h2>Tabel Nilai Mahasiswa</h2>
+        <table>
+            <tr>
+                <th>No</th>
+                <th>Nama</th>
+                <th>Materi</th>
+                <th>Nilai</th>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>Budi</td>
+                <td>HTML & CSS</td>
+                <td>90</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Siti</td>
+                <td>PHP</td>
+                <td>88</td>
+            </tr>
+        </table>
+    </div>
+</body>
+
+</html>
